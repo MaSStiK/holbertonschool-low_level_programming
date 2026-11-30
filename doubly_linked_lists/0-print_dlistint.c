@@ -2,7 +2,7 @@
 #include "lists.h"
 
 /**
- * print_list - Prints all the elements of a list_t list
+ * print_dlistint - Prints all the elements of a dlistint_s list
  * @h: Pointer to the first node
  *
  * Return: The number of nodes
