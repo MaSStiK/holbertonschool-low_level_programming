@@ -5,7 +5,7 @@
 /**
  * add_dnodeint - Adds a new node at the beginning of a dlistint_t list
  * @head: Pointer to the pointer to the first node
- * @str: String to duplicate
+ * @n: Integer to store in the new node
  *
  * Return: The address of the new node, or NULL on failure
  */
