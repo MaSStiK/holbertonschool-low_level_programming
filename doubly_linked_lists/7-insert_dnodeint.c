@@ -3,7 +3,7 @@
 #include "lists.h"
 
 /**
- * insert_dnodeint_at_index - Inserts a new node at a given index of a dlistint_t list
+ * insert_dnodeint_at_index - Inserts a node at a given index
  * @h: Pointer to the pointer to the first node
  * @idx: Index of the new node
  * @n: Integer to store in the new node
@@ -21,14 +21,6 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 	if (*h == NULL)
 		return (NULL);
 
-	new = malloc(sizeof(dlistint_t));
-	if (new == NULL)
-		return (NULL);
-
-	new->n = n;
-	new->next = NULL;
-	new->prev = NULL;
-
 	for (i = 0; i < idx - 1; i++)
 	{
 		if ((*h)->next == NULL)
@@ -37,6 +29,11 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 		h = &(*h)->next;
 	}
 
+	new = malloc(sizeof(dlistint_t));
+	if (new == NULL)
+		return (NULL);
+
+	new->n = n;
 	new->prev = *h;
 	h = &(*h)->next;
 	new->next = *h;
