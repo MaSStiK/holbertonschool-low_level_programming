@@ -20,5 +20,6 @@
 - 7-main.c - Test the insert_dnodeint_at_index function.
 - 8-delete_dnodeint.c - Delete a node at a given index of a doubly linked list.
 - 8-main.c - Test the delete_dnodeint_at_index function.
+- 102-result - Store the result of the largest palindrome made from the product of two 3-digit numbers.
 - _putchar.c - Write a single character to standard output using write.
 - lists.h - Define the dlistint_t structure and declare function prototypes used throughout the project.
