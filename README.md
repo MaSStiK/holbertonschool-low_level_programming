@@ -11,6 +11,7 @@ A repository for learning low-level programming in C, including compilation, bas
 - **`dynamic_analysis/`** - Debugging C programs using GDB and VS Code, setting breakpoints, inspecting variables at runtime, tracing execution flow, and extracting memory values.
 - **`function_pointers/`** - Working with function pointers, callbacks, array iteration, function selection, and implementing a command-line calculator using function pointers.
 - **`functions_nested_loops/`** - Function declarations and definitions, nested loops, character manipulation, arithmetic operations, and custom header files.
+- **`hash_tables/`** - Working with hash tables, implementing the djb2 hash algorithm, calculating key indexes, adding and retrieving key/value pairs, handling collisions using linked lists, and freeing dynamically allocated memory.
 - **`hello_world/`** - Introduction to C programming, GCC compilation, preprocessing, basic input/output, and coding style.
 - **`intro_debugging/`** - Debugging C programs using Python Tutor, tracing execution, inspecting variables, and fixing logic errors in loops and functions.
 - **`malloc_free/`** - Dynamic memory allocation using malloc and free, string manipulation, two-dimensional arrays, memory management, and preventing memory leaks.
