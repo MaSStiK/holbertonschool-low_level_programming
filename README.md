@@ -20,6 +20,7 @@ A repository for learning low-level programming in C, including compilation, bas
 - **`pointers_arrays_strings_1/`** - Working with pointers, arrays, strings, memory addresses, string manipulation, and integer conversion.
 - **`pointers_arrays_strings_2/`** - String concatenation, copying, comparison, character encoding, capitalization, and array manipulation.
 - **`pointers_arrays_strings_3/`** - Memory manipulation, character and substring searching, multidimensional arrays, matrix diagonals, and double pointers.
+- **`recursion/`** - Working with recursive functions, defining base cases and recursive calls, printing strings in direct and reverse order, calculating string lengths, factorials, powers, and natural square roots, and checking whether a number is prime.
 - **`secure_data_handling/`** - Secure memory management in C, handling ownership and lifetime of dynamically allocated data, implementing safe session creation, updates, deletion, and store cleanup, preventing memory leaks, use-after-free, and double frees, and validating memory safety with Valgrind.
 - **`simple-calculator/`** - Building a terminal-based interactive calculator in C, including menu navigation, arithmetic operations, user input handling, and division-by-zero validation.
 - **`singly_linked_lists/`** - Working with singly linked lists, traversing and counting nodes, adding nodes at the beginning and end, duplicating strings, and freeing dynamically allocated memory.
