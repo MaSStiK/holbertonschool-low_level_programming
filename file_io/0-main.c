@@ -4,8 +4,10 @@
 
 /**
  * main - Entry point
+ * @ac: Number of command-line arguments
+ * @av: Array of command-line arguments
  *
- * Return: Always 0 (Success)
+ * Return: 0 on completion, 1 if the number of arguments is incorrect
  */
 int main(int ac, char **av)
 {
