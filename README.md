@@ -9,6 +9,7 @@ A repository for learning low-level programming in C, including compilation, bas
 - **`benchmarking/`** - Measuring C program execution time, comparing algorithm performance, profiling individual processing phases, and analyzing runtime efficiency.
 - **`doubly_linked_lists/`** - Working with doubly linked lists, traversing and counting nodes, inserting and deleting nodes at specific positions, managing next and previous pointers, and freeing dynamically allocated memory.
 - **`dynamic_analysis/`** - Debugging C programs using GDB and VS Code, setting breakpoints, inspecting variables at runtime, tracing execution flow, and extracting memory values.
+- **`file_io/`** - Working with file descriptors and POSIX system calls, reading and writing files, creating files with specific permissions, appending text, copying files using fixed-size buffers, and handling file operation errors.
 - **`function_pointers/`** - Working with function pointers, callbacks, array iteration, function selection, and implementing a command-line calculator using function pointers.
 - **`functions_nested_loops/`** - Function declarations and definitions, nested loops, character manipulation, arithmetic operations, and custom header files.
 - **`hash_tables/`** - Working with hash tables, implementing the djb2 hash algorithm, calculating key indexes, adding and retrieving key/value pairs, handling collisions using linked lists, and freeing dynamically allocated memory.
